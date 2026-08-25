@@ -1,0 +1,1602 @@
+{
+  "projectGuid": "0",
+  "fileName": "Commercial Construction.mpp",
+  "exportedAt": "2026-06-15T01:53:37.2815615Z",
+  "clientVersion": "1.0.0",
+  "tasks": [
+    {
+      "uid": 1,
+      "name": "General Conditions",
+      "start": "2020-08-03T08:00:00",
+      "finish": "2020-08-25T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": []
+    },
+    {
+      "uid": 2,
+      "name": "Receive notice to proceed and sign contract",
+      "start": "2020-08-03T08:00:00",
+      "finish": "2020-08-05T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": []
+    },
+    {
+      "uid": 3,
+      "name": "Submit bond and insurance documents",
+      "start": "2020-08-06T08:00:00",
+      "finish": "2020-08-07T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        2
+      ]
+    },
+    {
+      "uid": 4,
+      "name": "Prepare and submit project schedule",
+      "start": "2020-08-10T08:00:00",
+      "finish": "2020-08-11T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        3
+      ]
+    },
+    {
+      "uid": 5,
+      "name": "Prepare and submit schedule of values",
+      "start": "2020-08-12T08:00:00",
+      "finish": "2020-08-13T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        4
+      ]
+    },
+    {
+      "uid": 6,
+      "name": "Obtain building permits",
+      "start": "2020-08-06T08:00:00",
+      "finish": "2020-08-11T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        2
+      ]
+    },
+    {
+      "uid": 7,
+      "name": "Submit preliminary shop drawings",
+      "start": "2020-08-12T08:00:00",
+      "finish": "2020-08-25T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        6
+      ]
+    },
+    {
+      "uid": 8,
+      "name": "Submit monthly requests for payment.",
+      "start": "2020-08-06T08:00:00",
+      "finish": "2020-08-06T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "Monthly requests for payment can be entered as a recurring task. See the Help topic \"Enter a recurring task.\"",
+      "predecessors": [
+        2
+      ]
+    },
+    {
+      "uid": 9,
+      "name": "Long Lead Procurement",
+      "start": "2020-08-07T08:00:00",
+      "finish": "2020-11-12T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": []
+    },
+    {
+      "uid": 10,
+      "name": "Submit shop drawings and order long lead items - steel",
+      "start": "2020-08-07T08:00:00",
+      "finish": "2020-08-20T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        8
+      ]
+    },
+    {
+      "uid": 11,
+      "name": "Submit shop drawings and order long lead items - roofing",
+      "start": "2020-08-26T08:00:00",
+      "finish": "2020-09-08T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        7
+      ]
+    },
+    {
+      "uid": 12,
+      "name": "Submit shop drawings and order long lead items - elevator",
+      "start": "2020-08-26T08:00:00",
+      "finish": "2020-09-08T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        7
+      ]
+    },
+    {
+      "uid": 13,
+      "name": "Submit shop drawings and order long lead items - plumbing",
+      "start": "2020-08-26T08:00:00",
+      "finish": "2020-09-08T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        7
+      ]
+    },
+    {
+      "uid": 14,
+      "name": "Submit shop drawings and order long lead items - electric",
+      "start": "2020-08-26T08:00:00",
+      "finish": "2020-09-08T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        7
+      ]
+    },
+    {
+      "uid": 15,
+      "name": "Submit shop drawings and order long lead items - HVAC",
+      "start": "2020-08-26T08:00:00",
+      "finish": "2020-09-08T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        7
+      ]
+    },
+    {
+      "uid": 16,
+      "name": "Detail, fabricate and deliver steel",
+      "start": "2020-08-21T08:00:00",
+      "finish": "2020-11-12T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        10
+      ]
+    },
+    {
+      "uid": 17,
+      "name": "Mobilize on Site",
+      "start": "2020-08-06T08:00:00",
+      "finish": "2020-08-19T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": []
+    },
+    {
+      "uid": 18,
+      "name": "Install temporary power",
+      "start": "2020-08-06T08:00:00",
+      "finish": "2020-08-07T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        2
+      ]
+    },
+    {
+      "uid": 19,
+      "name": "Install temporary water service",
+      "start": "2020-08-06T08:00:00",
+      "finish": "2020-08-07T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        2
+      ]
+    },
+    {
+      "uid": 20,
+      "name": "Set up site office",
+      "start": "2020-08-10T08:00:00",
+      "finish": "2020-08-12T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        18,
+        19
+      ]
+    },
+    {
+      "uid": 21,
+      "name": "Set line and grade benchmarks",
+      "start": "2020-08-13T08:00:00",
+      "finish": "2020-08-17T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        20
+      ]
+    },
+    {
+      "uid": 22,
+      "name": "Prepare site - lay down yard and temporary fencing",
+      "start": "2020-08-18T08:00:00",
+      "finish": "2020-08-19T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        21
+      ]
+    },
+    {
+      "uid": 23,
+      "name": "Site Grading and Utilities",
+      "start": "2020-08-20T08:00:00",
+      "finish": "2020-10-07T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": []
+    },
+    {
+      "uid": 24,
+      "name": "Clear and grub site",
+      "start": "2020-08-20T08:00:00",
+      "finish": "2020-08-24T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        20,
+        22
+      ]
+    },
+    {
+      "uid": 25,
+      "name": "Stone site access and temporary parking area",
+      "start": "2020-08-25T08:00:00",
+      "finish": "2020-08-26T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        24,
+        22
+      ]
+    },
+    {
+      "uid": 26,
+      "name": "Rough grade site (cut and fill)",
+      "start": "2020-08-27T08:00:00",
+      "finish": "2020-09-02T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        25
+      ]
+    },
+    {
+      "uid": 27,
+      "name": "Install storm drainage",
+      "start": "2020-09-03T08:00:00",
+      "finish": "2020-09-16T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        26
+      ]
+    },
+    {
+      "uid": 28,
+      "name": "Install exterior fire line and building fire riser",
+      "start": "2020-09-03T08:00:00",
+      "finish": "2020-09-16T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        26
+      ]
+    },
+    {
+      "uid": 29,
+      "name": "Perform final site grading",
+      "start": "2020-09-17T08:00:00",
+      "finish": "2020-09-30T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        28
+      ]
+    },
+    {
+      "uid": 30,
+      "name": "Erect building batter boards and layout building",
+      "start": "2020-10-01T08:00:00",
+      "finish": "2020-10-07T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        29
+      ]
+    },
+    {
+      "uid": 31,
+      "name": "Foundations",
+      "start": "2020-10-08T08:00:00",
+      "finish": "2020-11-23T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": []
+    },
+    {
+      "uid": 32,
+      "name": "Excavate foundations",
+      "start": "2020-10-08T08:00:00",
+      "finish": "2020-10-21T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        30
+      ]
+    },
+    {
+      "uid": 33,
+      "name": "Excavate elevator pit",
+      "start": "2020-10-08T08:00:00",
+      "finish": "2020-10-09T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        30
+      ]
+    },
+    {
+      "uid": 34,
+      "name": "Form column piers and spread foundations",
+      "start": "2020-10-22T08:00:00",
+      "finish": "2020-10-27T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        32
+      ]
+    },
+    {
+      "uid": 35,
+      "name": "Rough-in electric and plumbing in elevator",
+      "start": "2020-10-12T08:00:00",
+      "finish": "2020-10-15T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        33
+      ]
+    },
+    {
+      "uid": 36,
+      "name": "Form elevator pit walls",
+      "start": "2020-10-16T08:00:00",
+      "finish": "2020-10-21T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        35
+      ]
+    },
+    {
+      "uid": 37,
+      "name": "Set reinforcing and anchor bolts",
+      "start": "2020-10-28T08:00:00",
+      "finish": "2020-11-02T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        34
+      ]
+    },
+    {
+      "uid": 38,
+      "name": "Pour column piers and foundations",
+      "start": "2020-11-03T08:00:00",
+      "finish": "2020-11-09T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        37
+      ]
+    },
+    {
+      "uid": 39,
+      "name": "Pour concrete elevator walls",
+      "start": "2020-10-22T08:00:00",
+      "finish": "2020-10-22T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        36
+      ]
+    },
+    {
+      "uid": 40,
+      "name": "Cure elevator wall concrete",
+      "start": "2020-10-23T08:00:00",
+      "finish": "2020-11-02T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        39
+      ]
+    },
+    {
+      "uid": 41,
+      "name": "Cure piers and foundations",
+      "start": "2020-11-10T08:00:00",
+      "finish": "2020-11-18T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        38
+      ]
+    },
+    {
+      "uid": 42,
+      "name": "Strip wall forms",
+      "start": "2020-11-03T08:00:00",
+      "finish": "2020-11-03T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        40
+      ]
+    },
+    {
+      "uid": 43,
+      "name": "Strip column piers and foundation forms",
+      "start": "2020-11-19T08:00:00",
+      "finish": "2020-11-23T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        41
+      ]
+    },
+    {
+      "uid": 44,
+      "name": "Install pneumatic tube in elevator pit",
+      "start": "2020-11-04T08:00:00",
+      "finish": "2020-11-06T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        42
+      ]
+    },
+    {
+      "uid": 45,
+      "name": "Prepare and pour concrete floor in elevator pit",
+      "start": "2020-11-09T08:00:00",
+      "finish": "2020-11-09T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        44
+      ]
+    },
+    {
+      "uid": 46,
+      "name": "Steel Erection",
+      "start": "2020-11-24T08:00:00",
+      "finish": "2021-01-25T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": []
+    },
+    {
+      "uid": 47,
+      "name": "Erect steel columns, beams and joist - 1st and 2nd floors",
+      "start": "2020-11-24T08:00:00",
+      "finish": "2020-12-07T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        43,
+        16
+      ]
+    },
+    {
+      "uid": 48,
+      "name": "Erect steel columns, beams and joist - 3rd floor and roof",
+      "start": "2020-12-08T08:00:00",
+      "finish": "2020-12-21T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        47
+      ]
+    },
+    {
+      "uid": 49,
+      "name": "Install miscellaneous iron and bracing - 1st and 2nd floors",
+      "start": "2020-12-08T08:00:00",
+      "finish": "2020-12-21T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        47
+      ]
+    },
+    {
+      "uid": 50,
+      "name": "Install miscellaneous iron and bracing - 3rd floor and roof",
+      "start": "2020-12-22T08:00:00",
+      "finish": "2021-01-04T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        48
+      ]
+    },
+    {
+      "uid": 51,
+      "name": "Install stairs and miscellaneous iron railing",
+      "start": "2021-01-05T08:00:00",
+      "finish": "2021-01-18T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        50
+      ]
+    },
+    {
+      "uid": 52,
+      "name": "Touch-up paint on steel",
+      "start": "2021-01-19T08:00:00",
+      "finish": "2021-01-25T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        51
+      ]
+    },
+    {
+      "uid": 53,
+      "name": "Form and Pour Concrete - Floors and Roof",
+      "start": "2020-12-08T08:00:00",
+      "finish": "2021-04-05T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": []
+    },
+    {
+      "uid": 54,
+      "name": "Form 2nd floor including all floor openings",
+      "start": "2021-01-26T08:00:00",
+      "finish": "2021-02-01T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        52,
+        13,
+        14,
+        15,
+        47
+      ]
+    },
+    {
+      "uid": 55,
+      "name": "Install rebar and in-floor utilities (including mechanical, electrical, plumbing)",
+      "start": "2020-12-08T08:00:00",
+      "finish": "2020-12-14T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        47
+      ]
+    },
+    {
+      "uid": 56,
+      "name": "Pour 2nd floor slab",
+      "start": "2021-02-02T08:00:00",
+      "finish": "2021-02-05T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        55,
+        54
+      ]
+    },
+    {
+      "uid": 57,
+      "name": "Cure 2nd floor slab",
+      "start": "2021-02-08T08:00:00",
+      "finish": "2021-02-16T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        56
+      ]
+    },
+    {
+      "uid": 58,
+      "name": "Strip forms from 2nd floor slab",
+      "start": "2021-02-17T08:00:00",
+      "finish": "2021-02-18T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        57
+      ]
+    },
+    {
+      "uid": 59,
+      "name": "Form 3rd floor including all floor openings",
+      "start": "2021-02-17T08:00:00",
+      "finish": "2021-02-23T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        57
+      ]
+    },
+    {
+      "uid": 60,
+      "name": "Install rebar and in-floor utilities (including mechanical, electrical, plumbing)",
+      "start": "2021-02-17T08:00:00",
+      "finish": "2021-02-23T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        57
+      ]
+    },
+    {
+      "uid": 61,
+      "name": "Pour 3rd floor slab",
+      "start": "2021-02-24T08:00:00",
+      "finish": "2021-03-01T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        60,
+        59
+      ]
+    },
+    {
+      "uid": 62,
+      "name": "Cure 3rd floor slab",
+      "start": "2021-03-02T08:00:00",
+      "finish": "2021-03-10T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        61
+      ]
+    },
+    {
+      "uid": 63,
+      "name": "Strip forms from 3rd floor slab",
+      "start": "2021-03-11T08:00:00",
+      "finish": "2021-03-12T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        62
+      ]
+    },
+    {
+      "uid": 64,
+      "name": "Form roof slab including all floor openings",
+      "start": "2021-03-11T08:00:00",
+      "finish": "2021-03-17T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        62
+      ]
+    },
+    {
+      "uid": 65,
+      "name": "Install rebar and in-floor utilities (including mechanical, electrical, plumbing)",
+      "start": "2021-03-11T08:00:00",
+      "finish": "2021-03-17T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        62
+      ]
+    },
+    {
+      "uid": 66,
+      "name": "Pour roof slab",
+      "start": "2021-03-18T08:00:00",
+      "finish": "2021-03-23T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        65,
+        64
+      ]
+    },
+    {
+      "uid": 67,
+      "name": "Cure roof slab",
+      "start": "2021-03-24T08:00:00",
+      "finish": "2021-04-01T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        66
+      ]
+    },
+    {
+      "uid": 68,
+      "name": "Strip forms from roof slab",
+      "start": "2021-04-02T08:00:00",
+      "finish": "2021-04-05T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        67
+      ]
+    },
+    {
+      "uid": 69,
+      "name": "Form 1st floor",
+      "start": "2021-02-19T08:00:00",
+      "finish": "2021-02-24T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        58
+      ]
+    },
+    {
+      "uid": 70,
+      "name": "Install electrical underground",
+      "start": "2021-02-19T08:00:00",
+      "finish": "2021-02-25T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        58
+      ]
+    },
+    {
+      "uid": 71,
+      "name": "Install plumbing underground",
+      "start": "2021-02-19T08:00:00",
+      "finish": "2021-02-25T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        58
+      ]
+    },
+    {
+      "uid": 72,
+      "name": "Install rebar and in-floor utilities",
+      "start": "2021-02-19T08:00:00",
+      "finish": "2021-02-24T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        58
+      ]
+    },
+    {
+      "uid": 73,
+      "name": "Pour 1st floor slab",
+      "start": "2021-02-26T08:00:00",
+      "finish": "2021-03-03T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        69,
+        72,
+        70,
+        71
+      ]
+    },
+    {
+      "uid": 74,
+      "name": "Cure 1st floor slab",
+      "start": "2021-03-04T08:00:00",
+      "finish": "2021-03-12T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        73
+      ]
+    },
+    {
+      "uid": 75,
+      "name": "Strip forms from 1st floor slab",
+      "start": "2021-03-15T08:00:00",
+      "finish": "2021-03-16T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        74
+      ]
+    },
+    {
+      "uid": 76,
+      "name": "Carpentry Work",
+      "start": "2021-04-06T08:00:00",
+      "finish": "2021-04-26T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": []
+    },
+    {
+      "uid": 77,
+      "name": "Install exterior sheathing and metal studs",
+      "start": "2021-04-06T08:00:00",
+      "finish": "2021-04-26T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        63,
+        68
+      ]
+    },
+    {
+      "uid": 78,
+      "name": "Masonry Work",
+      "start": "2021-01-05T08:00:00",
+      "finish": "2021-06-07T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": []
+    },
+    {
+      "uid": 79,
+      "name": "Rough-in plumbing at toilets and masonry walls",
+      "start": "2021-03-17T08:00:00",
+      "finish": "2021-04-13T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        75,
+        13
+      ]
+    },
+    {
+      "uid": 80,
+      "name": "Lay masonry at core, mechanical, and toilets",
+      "start": "2021-01-05T08:00:00",
+      "finish": "2021-02-01T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        49,
+        50
+      ]
+    },
+    {
+      "uid": 81,
+      "name": "Install exterior masonry work",
+      "start": "2021-04-27T08:00:00",
+      "finish": "2021-05-31T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        77
+      ]
+    },
+    {
+      "uid": 82,
+      "name": "Install roof drains",
+      "start": "2021-06-01T08:00:00",
+      "finish": "2021-06-02T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        81
+      ]
+    },
+    {
+      "uid": 83,
+      "name": "Install tile in toilet rooms",
+      "start": "2021-04-14T08:00:00",
+      "finish": "2021-04-27T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        79
+      ]
+    },
+    {
+      "uid": 84,
+      "name": "Clean masonry",
+      "start": "2021-06-01T08:00:00",
+      "finish": "2021-06-07T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        81
+      ]
+    },
+    {
+      "uid": 85,
+      "name": "Clean toilet room tile",
+      "start": "2021-04-28T08:00:00",
+      "finish": "2021-05-04T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        83
+      ]
+    },
+    {
+      "uid": 86,
+      "name": "Roofing",
+      "start": "2021-06-01T08:00:00",
+      "finish": "2021-07-13T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": []
+    },
+    {
+      "uid": 87,
+      "name": "Install flashing at parapet walls",
+      "start": "2021-06-01T08:00:00",
+      "finish": "2021-06-04T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        81
+      ]
+    },
+    {
+      "uid": 88,
+      "name": "Pour lightweight concrete roof fill",
+      "start": "2021-06-07T08:00:00",
+      "finish": "2021-06-08T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        11,
+        82,
+        87
+      ]
+    },
+    {
+      "uid": 89,
+      "name": "Install seamless roofing material",
+      "start": "2021-06-16T08:00:00",
+      "finish": "2021-06-22T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": []
+    },
+    {
+      "uid": 90,
+      "name": "Spread stone ballast on seamless roof",
+      "start": "2021-06-23T08:00:00",
+      "finish": "2021-06-29T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        89
+      ]
+    },
+    {
+      "uid": 91,
+      "name": "Set rooftop equipment",
+      "start": "2021-06-30T08:00:00",
+      "finish": "2021-07-13T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        90
+      ]
+    },
+    {
+      "uid": 92,
+      "name": "Window wall and store front closures",
+      "start": "2021-06-01T08:00:00",
+      "finish": "2021-08-23T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": []
+    },
+    {
+      "uid": 93,
+      "name": "Install window wall aluminum and glass",
+      "start": "2021-06-01T08:00:00",
+      "finish": "2021-07-05T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        81
+      ]
+    },
+    {
+      "uid": 94,
+      "name": "Install interior stud walls and drywall",
+      "start": "2021-07-06T08:00:00",
+      "finish": "2021-08-09T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        93
+      ]
+    },
+    {
+      "uid": 95,
+      "name": "Install interior doors and hardware",
+      "start": "2021-08-10T08:00:00",
+      "finish": "2021-08-23T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        94
+      ]
+    },
+    {
+      "uid": 96,
+      "name": "Install store front doors and hardware",
+      "start": "2021-06-01T08:00:00",
+      "finish": "2021-06-21T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        81
+      ]
+    },
+    {
+      "uid": 97,
+      "name": "Building Finishes",
+      "start": "2021-07-06T08:00:00",
+      "finish": "2021-10-25T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": []
+    },
+    {
+      "uid": 98,
+      "name": "Install millwork and wood trim",
+      "start": "2021-08-10T08:00:00",
+      "finish": "2021-08-30T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        96,
+        94
+      ]
+    },
+    {
+      "uid": 99,
+      "name": "Paint walls and woodwork",
+      "start": "2021-08-31T08:00:00",
+      "finish": "2021-09-27T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        98,
+        95
+      ]
+    },
+    {
+      "uid": 100,
+      "name": "Install conduit at ceiling plenum space",
+      "start": "2021-07-06T08:00:00",
+      "finish": "2021-07-26T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        93
+      ]
+    },
+    {
+      "uid": 101,
+      "name": "Install duct in ceiling plenum space",
+      "start": "2021-08-10T08:00:00",
+      "finish": "2021-08-30T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        94,
+        100
+      ]
+    },
+    {
+      "uid": 102,
+      "name": "Install ceiling grid",
+      "start": "2021-08-31T08:00:00",
+      "finish": "2021-09-13T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        94,
+        101
+      ]
+    },
+    {
+      "uid": 103,
+      "name": "Install ceiling tile",
+      "start": "2021-09-14T08:00:00",
+      "finish": "2021-09-27T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        102
+      ]
+    },
+    {
+      "uid": 104,
+      "name": "Hang wallpaper",
+      "start": "2021-09-14T08:00:00",
+      "finish": "2021-09-27T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        102
+      ]
+    },
+    {
+      "uid": 105,
+      "name": "Install building carpet",
+      "start": "2021-09-28T08:00:00",
+      "finish": "2021-10-25T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        99
+      ]
+    },
+    {
+      "uid": 106,
+      "name": "Install hardware and accessories",
+      "start": "2021-09-28T08:00:00",
+      "finish": "2021-10-18T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        99
+      ]
+    },
+    {
+      "uid": 107,
+      "name": "Complete interior and exterior sod and plantings",
+      "start": "2021-09-28T08:00:00",
+      "finish": "2021-10-11T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        99
+      ]
+    },
+    {
+      "uid": 108,
+      "name": "Pave, curb, and stripe parking lot",
+      "start": "2021-10-12T08:00:00",
+      "finish": "2021-10-25T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        107
+      ]
+    },
+    {
+      "uid": 109,
+      "name": "Elevators",
+      "start": "2021-02-02T08:00:00",
+      "finish": "2021-03-29T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": []
+    },
+    {
+      "uid": 110,
+      "name": "Set elevator equipment in shafts",
+      "start": "2021-02-02T08:00:00",
+      "finish": "2021-03-01T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        80,
+        45,
+        12
+      ]
+    },
+    {
+      "uid": 111,
+      "name": "Set equipment in mechanical room",
+      "start": "2021-03-02T08:00:00",
+      "finish": "2021-03-15T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        110
+      ]
+    },
+    {
+      "uid": 112,
+      "name": "Test and align doors and equipment",
+      "start": "2021-03-16T08:00:00",
+      "finish": "2021-03-29T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        111
+      ]
+    },
+    {
+      "uid": 113,
+      "name": "Plumbing",
+      "start": "2021-06-08T08:00:00",
+      "finish": "2021-10-11T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": []
+    },
+    {
+      "uid": 114,
+      "name": "Rough-in plumbing in drywall walls",
+      "start": "2021-07-06T08:00:00",
+      "finish": "2021-08-02T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        93
+      ]
+    },
+    {
+      "uid": 115,
+      "name": "Tie-in fire line riser and set valves",
+      "start": "2021-06-08T08:00:00",
+      "finish": "2021-06-21T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        84
+      ]
+    },
+    {
+      "uid": 116,
+      "name": "Set plumbing fixtures and trim",
+      "start": "2021-08-03T08:00:00",
+      "finish": "2021-08-23T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        85,
+        114,
+        79
+      ]
+    },
+    {
+      "uid": 117,
+      "name": "Flush, test, and clean piping and fixtures",
+      "start": "2021-09-28T08:00:00",
+      "finish": "2021-10-11T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        99,
+        115,
+        116
+      ]
+    },
+    {
+      "uid": 118,
+      "name": "Electrical",
+      "start": "2021-03-17T08:00:00",
+      "finish": "2021-09-27T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": []
+    },
+    {
+      "uid": 119,
+      "name": "Rough-in electrical in masonry walls",
+      "start": "2021-03-17T08:00:00",
+      "finish": "2021-04-13T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        75,
+        14
+      ]
+    },
+    {
+      "uid": 120,
+      "name": "Rough-in electrical in drywall walls",
+      "start": "2021-07-06T08:00:00",
+      "finish": "2021-08-02T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        93
+      ]
+    },
+    {
+      "uid": 121,
+      "name": "Pull wire in conduit and set area transformers",
+      "start": "2021-07-27T08:00:00",
+      "finish": "2021-08-16T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        119,
+        100
+      ]
+    },
+    {
+      "uid": 122,
+      "name": "Install and terminate electrical devices",
+      "start": "2021-08-17T08:00:00",
+      "finish": "2021-09-06T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        121,
+        120
+      ]
+    },
+    {
+      "uid": 123,
+      "name": "Make electrical terminations for HVAC equipment",
+      "start": "2021-08-17T08:00:00",
+      "finish": "2021-08-18T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        121,
+        91
+      ]
+    },
+    {
+      "uid": 124,
+      "name": "Install light fixtures - test and clean",
+      "start": "2021-09-14T08:00:00",
+      "finish": "2021-09-27T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        102,
+        122
+      ]
+    },
+    {
+      "uid": 125,
+      "name": "Heating and Ventilating - AC",
+      "start": "2021-02-02T08:00:00",
+      "finish": "2021-10-11T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": []
+    },
+    {
+      "uid": 126,
+      "name": "Set equipment in mechanical room",
+      "start": "2021-02-02T08:00:00",
+      "finish": "2021-02-15T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        80,
+        15
+      ]
+    },
+    {
+      "uid": 127,
+      "name": "Rough-in mechanical in masonry walls",
+      "start": "2021-03-17T08:00:00",
+      "finish": "2021-04-13T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        75
+      ]
+    },
+    {
+      "uid": 128,
+      "name": "Rough-in mechanical in drywall walls",
+      "start": "2021-07-06T08:00:00",
+      "finish": "2021-07-19T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        93
+      ]
+    },
+    {
+      "uid": 129,
+      "name": "Install duct in building chase",
+      "start": "2021-07-06T08:00:00",
+      "finish": "2021-07-26T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        126,
+        127,
+        93
+      ]
+    },
+    {
+      "uid": 130,
+      "name": "Set HVAC trim and test and balance system",
+      "start": "2021-09-14T08:00:00",
+      "finish": "2021-10-11T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        102,
+        129,
+        123
+      ]
+    },
+    {
+      "uid": 131,
+      "name": "Final Clean-up and Occupancy",
+      "start": "2021-08-10T08:00:00",
+      "finish": "2021-11-01T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": []
+    },
+    {
+      "uid": 132,
+      "name": "Install hard tile flooring in common areas",
+      "start": "2021-08-10T08:00:00",
+      "finish": "2021-08-16T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        94
+      ]
+    },
+    {
+      "uid": 133,
+      "name": "Clean hard tile floors",
+      "start": "2021-08-17T08:00:00",
+      "finish": "2021-08-20T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        132
+      ]
+    },
+    {
+      "uid": 134,
+      "name": "Remove debris from building and do final clean-up",
+      "start": "2021-10-26T08:00:00",
+      "finish": "2021-10-29T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        105,
+        104,
+        106,
+        107,
+        117,
+        124,
+        103,
+        133
+      ]
+    },
+    {
+      "uid": 135,
+      "name": "Substantial completion date",
+      "start": "2021-11-01T08:00:00",
+      "finish": "2021-11-01T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        134
+      ]
+    },
+    {
+      "uid": 136,
+      "name": "Complete Final Inspections",
+      "start": "2021-11-01T08:00:00",
+      "finish": "2021-11-08T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": []
+    },
+    {
+      "uid": 137,
+      "name": "Complete elevator inspection and certification",
+      "start": "2021-11-01T08:00:00",
+      "finish": "2021-11-03T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        134,
+        112
+      ]
+    },
+    {
+      "uid": 138,
+      "name": "Perform architect's inspection",
+      "start": "2021-11-04T08:00:00",
+      "finish": "2021-11-04T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        134,
+        108,
+        137
+      ]
+    },
+    {
+      "uid": 139,
+      "name": "Perform local building agency inspection",
+      "start": "2021-11-05T08:00:00",
+      "finish": "2021-11-05T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        138
+      ]
+    },
+    {
+      "uid": 140,
+      "name": "Perform Fire Marshal's inspection",
+      "start": "2021-11-08T08:00:00",
+      "finish": "2021-11-08T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        139
+      ]
+    },
+    {
+      "uid": 141,
+      "name": "Complete punch list items from all inspections",
+      "start": "2021-11-09T08:00:00",
+      "finish": "2021-11-22T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        140
+      ]
+    },
+    {
+      "uid": 142,
+      "name": "Obtain certificate of occupancy",
+      "start": "2021-11-23T08:00:00",
+      "finish": "2021-11-24T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        141
+      ]
+    },
+    {
+      "uid": 143,
+      "name": "Issue final completion documents including warranties",
+      "start": "2021-11-23T08:00:00",
+      "finish": "2021-11-23T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        141
+      ]
+    },
+    {
+      "uid": 144,
+      "name": "Issue final request for payment",
+      "start": "2021-11-25T08:00:00",
+      "finish": "2021-11-25T17:00:00",
+      "percentComplete": 0.0,
+      "notes": "",
+      "predecessors": [
+        142,
+        143
+      ]
+    }
+  ]
+}
